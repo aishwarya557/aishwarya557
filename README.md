@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Aishwarya! 👋
 
-<!--
-**aishwarya557/aishwarya557** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science and Engineering Undergraduate at BVRIT  
+💻 Interested in Software Development and Problem Solving  
+🌱 Currently learning Java, Data Structures and Web Development
 
-Here are some ideas to get you started:
+## 🛠️ Technical Skills
+- **Languages:** C, Java
+- **Core Concepts:** Data Structures, Object-Oriented Programming
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Backend:** Spring Boot, Node.js, Express.js
+- **Database:** MySQL, Supabase
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### Bright Future Coaching Institute
+A responsive full-stack coaching website with enquiry management, admin authentication, and dashboard.
+
+## 🎯 Areas of Interest
+- Software Development
+- Problem Solving
+- Learning New Technologies
+
+## 📫 Connect With Me
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/maloth-aishwarya-a1abb737b/)
+- **Email:** mmalothaishwarya@gmail.com
+
+---
+⭐ *Always learning, building, and improving.*
+
